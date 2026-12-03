@@ -1,0 +1,23 @@
+$ node --test tests/*.test.js && bash demo.sh && node statusline.js < tests/fixtures/real-session-2.1.335.json | grep -q 'ctx 1%' && echo 'OK real Claude Code session JSON renders'
+
+✔ low context is green, shows model, folder, cost (0.951917ms)
+✔ medium context is yellow (0.171479ms)
+✔ high context is red with a warning (0.137692ms)
+✔ percent computed from token usage when used_percentage is absent (0.182963ms)
+✔ works as a stdin command and survives junk input (46.279559ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 108.384565
+tests/fixtures/high.json:    Sonnet │ my-app │ ctx 91% ⚠ consider /compact │ $3.75
+tests/fixtures/low.json:     Opus │ my-app │ ctx 12% │ $0.42
+tests/fixtures/mid.json:     Sonnet │ my-app │ ctx 62% │ $1.20
+tests/fixtures/real-session-2.1.335.json: qwen2.5:3b │ sldemo │ ⎇ feature/statusline-demo │ ctx 1% │ $0.05
+tests/fixtures/tokens.json:  Haiku │ my-app │ ctx 45% │ $0.42
+OK real Claude Code session JSON renders
+
+[exit code 0]

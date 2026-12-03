@@ -1,0 +1,63 @@
+{
+  "session_id": "fef7fa9e-81e4-4866-b802-e19bc05a41a8",
+  "transcript_path": "~/.claude/projects/-tmp-sldemo/<session>.jsonl",
+  "cwd": "/tmp/sldemo",
+  "prompt_id": "d1107ef6-53d6-4fb5-94a2-8016d160a198",
+  "effort": {
+    "level": "high"
+  },
+  "model": {
+    "id": "qwen2.5:3b",
+    "display_name": "qwen2.5:3b"
+  },
+  "workspace": {
+    "current_dir": "/tmp/sldemo",
+    "project_dir": "/tmp/sldemo",
+    "added_dirs": []
+  },
+  "version": "2.1.335",
+  "output_style": {
+    "name": "default"
+  },
+  "cost": {
+    "total_cost_usd": 0.0482044,
+    "total_duration_ms": 129478,
+    "total_api_duration_ms": 108073,
+    "total_lines_added": 0,
+    "total_lines_removed": 0
+  },
+  "context_window": {
+    "total_input_tokens": 11982,
+    "total_output_tokens": 18,
+    "context_window_size": 1000000,
+    "current_usage": {
+      "input_tokens": 11960,
+      "output_tokens": 18,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 22
+    },
+    "used_percentage": 1,
+    "remaining_percentage": 99
+  },
+  "exceeds_200k_tokens": false,
+  "prompt_cache": {
+    "warm": true,
+    "caching_observed": true,
+    "ttl": "5m",
+    "expires_at": 1796258786,
+    "requests": 1,
+    "misses": 0,
+    "expected_rebuilds": 0,
+    "hit_ratio": 0.0018360874645301285,
+    "cache_write_tokens": 0,
+    "miss_recache_tokens": 0,
+    "last_miss_at": null,
+    "last_miss_cause": null,
+    "miss_causes": {},
+    "recache_tokens_if_cold": 11982
+  },
+  "fast_mode": false,
+  "thinking": {
+    "enabled": true
+  }
+}

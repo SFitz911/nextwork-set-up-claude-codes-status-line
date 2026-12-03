@@ -1,0 +1,19 @@
+{
+  "hook_event_name": "Status",
+  "session_id": "fixture",
+  "model": {
+    "id": "claude-x",
+    "display_name": "Opus"
+  },
+  "workspace": {
+    "current_dir": "/home/me/my-app",
+    "project_dir": "/home/me/my-app"
+  },
+  "cost": {
+    "total_cost_usd": 0.42
+  },
+  "context_window": {
+    "context_window_size": 200000,
+    "used_percentage": 12.0
+  }
+}
